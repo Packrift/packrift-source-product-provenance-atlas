@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: Packrift Source-Product Provenance Atlas Public Source
+message: Cite this public source package for the Packrift Source-Product Provenance Atlas.
+type: dataset
+authors:
+  - family-names: Packrift
+    given-names: LLC
+date-released: 2026-06-04
+repository-code: https://github.com/Packrift/packrift-source-product-provenance-atlas
+url: https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html
+

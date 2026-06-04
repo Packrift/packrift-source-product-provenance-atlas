@@ -1,0 +1,27 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "title": "Packrift Source-Product Provenance Atlas Public Source",
+  "description": "Public source-of-record package for the Packrift Source-Product Provenance Atlas.",
+  "landingPage": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "title": "Source product usage JSON",
+      "downloadURL": "data/packingsolver-fixtures/source-product-usage.json",
+      "mediaType": "application/json"
+    },
+    {
+      "@type": "Distribution",
+      "title": "Source product usage CSV",
+      "downloadURL": "data/packingsolver-fixtures/source-product-usage.csv",
+      "mediaType": "text/csv"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  }
+}
+

@@ -1,0 +1,27 @@
+{
+  "titles": [
+    {
+      "title": "Packrift Source-Product Provenance Atlas Public Source"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publisher": "Packrift LLC",
+  "publicationYear": 2026,
+  "types": {
+    "resourceTypeGeneral": "Dataset",
+    "resourceType": "Public source package"
+  },
+  "url": "https://github.com/Packrift/packrift-source-product-provenance-atlas",
+  "relatedIdentifiers": [
+    {
+      "relatedIdentifier": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html",
+      "relatedIdentifierType": "URL",
+      "relationType": "Documents"
+    }
+  ]
+}
+

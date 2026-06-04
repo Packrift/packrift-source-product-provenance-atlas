@@ -1,0 +1,152 @@
+{
+  "checks": {
+    "checksum_entries": 323,
+    "csv_files_parsed": 1,
+    "csv_rows": {
+      "data/packingsolver-fixtures/source-product-usage.csv": 308
+    },
+    "excluded_artifact_hits": [],
+    "family_html_pages": 2,
+    "file_count_excluding_validation_receipt": 324,
+    "final_file_count_including_validation_receipt": 325,
+    "html_file_count": 310,
+    "index_html_pages": 1,
+    "json_files_parsed": 7,
+    "json_product_count": 307,
+    "live_challenge_hits": [],
+    "live_noindex_hits": [],
+    "live_readback_sample": [
+      {
+        "bytes": 10347,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "data/packingsolver-fixtures/source-product-usage-summary.json",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage-summary.json",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 165136,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "data/packingsolver-fixtures/source-product-usage.csv",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage.csv",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 1394190,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "data/packingsolver-fixtures/source-product-usage.json",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage.json",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 1503,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "data/packingsolver-fixtures/source-product-usage.schema.json",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage.schema.json",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 19785,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "packingsolver-source-products.html",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 5916,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "packingsolver-source-products/ml11114.html",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products/ml11114.html",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 5705,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "packingsolver-source-products/ml1181.html",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products/ml1181.html",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 8033,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "packingsolver-source-products/ml1291r.html",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products/ml1291r.html",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 6413,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "packingsolver-source-products/ml1296.html",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products/ml1296.html",
+        "x_robots_tag": "index, follow"
+      },
+      {
+        "bytes": 6377,
+        "has_challenge_marker": false,
+        "has_noindex": false,
+        "local_path": "packingsolver-source-products/ml1296k.html",
+        "sha256_match": true,
+        "status": 200,
+        "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products/ml1296k.html",
+        "x_robots_tag": "index, follow"
+      }
+    ],
+    "live_sha_mismatches": [],
+    "live_status_failures": [],
+    "live_url_count_checked": 314,
+    "private_marker_hits": [],
+    "schema_keys": [
+      "$schema",
+      "additionalProperties",
+      "properties",
+      "required",
+      "title",
+      "type"
+    ],
+    "sitemap_missing_local_files": [],
+    "sitemap_unique_url_count": 314,
+    "sitemap_url_count": 314,
+    "source_product_html_pages": 307,
+    "summary_counts": {
+      "candidate_carton_skus": 120,
+      "family_pages": 2,
+      "item_lines": 803,
+      "multi_role_skus": 120,
+      "scenario_item_skus": 238,
+      "source_scenarios": 350,
+      "target_carton_skus": 117,
+      "used_source_products": 307
+    }
+  },
+  "errors": [],
+  "package_root": "/Users/farhan/Downloads/packrift-backlinks/execution/current-source-product-provenance-atlas-github-source-2026-06-04-0542-utc",
+  "source_site": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html",
+  "status": "pass",
+  "validated_at": "2026-06-04T05:42:00Z"
+}

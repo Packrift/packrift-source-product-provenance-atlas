@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift Packingsolver Source Product Provenance Atlas</title>
+  <meta name="description" content="Public source-product provenance atlas for Packrift packingsolver fixture records.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" href="/llms.txt" type="text/plain">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Packrift Packingsolver Source Product Provenance Atlas",
+  "description": "Maps public Packrift source product records to their roles in generated packingsolver fixture inputs.",
+  "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/schema+json",
+      "contentUrl": "https://packrift-benchmark-navigator.vercel.app/data/packingsolver-fixtures/source-product-usage.schema.json"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Packrift Benchmark Navigator</a>
+    <nav aria-label="Primary">
+      <a href="/sources.html">Sources</a>
+      <a href="/verification-ledger.html">Verification</a>
+      <a href="/packingsolver-fixtures.html">Fixtures</a>
+      <a href="/packingsolver-scenarios.html">Scenarios</a>
+      <a href="/packingsolver-families.html">Families</a>
+      <a href="/packingsolver-cartons.html">Cartons</a>
+      <a href="/packingsolver-constraint-atlas.html">Constraint Atlas</a>
+      <a href="/packingsolver-source-products.html" aria-current="page">Source Products</a>
+      <a href="/packingsolver-data-contract.html">Data Contract</a>
+      <a href="/packingsolver-format-spec.html">Format Map</a>
+      <a href="/packingsolver-fixture-publication-kit.html">Package</a>
+      <a href="/citation.html">Citation</a>
+    </nav>
+  </header>
+  <main>
+    <section class="overview">
+      <div>
+        <p class="eyebrow">Source-product provenance</p>
+        <h1>Real Packrift source products behind the packingsolver fixture pack.</h1>
+        <p class="lede">This atlas maps each used public Packrift source SKU to its role in the generated packingsolver fixture corpus: candidate carton, scenario item, target carton anchor, scenario-family distribution, fill-band distribution, and sample scenario links.</p>
+        <div class="actions">
+          <a class="button primary" href="/data/packingsolver-fixtures/source-product-usage.json">Open JSON</a>
+          <a class="button" href="/data/packingsolver-fixtures/source-product-usage.csv">Download CSV</a>
+          <a class="button" href="/packingsolver-fixtures.html">Fixture Pack</a>
+        </div>
+      </div>
+      <div class="metric-grid compact">
+    <div class="metric"><strong>307</strong><span>used source SKUs</span></div>
+    <div class="metric"><strong>238</strong><span>scenario item SKUs</span></div>
+    <div class="metric"><strong>120</strong><span>candidate carton SKUs</span></div>
+    <div class="metric"><strong>120</strong><span>multi-role SKUs</span></div>
+  </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <p class="eyebrow">Why this exists</p>
+        <h2>Dataset provenance, not PDP copy</h2>
+      </div>
+      <div class="definition-list">
+        <article class="definition"><strong>Public source rows</strong><span>Every SKU page links back to a real public Packrift product URL and shows only dataset usage facts.</span></article>
+        <article class="definition"><strong>Fixture roles</strong><span>Role flags separate candidate cartons, generated scenario items, and target carton anchors.</span></article>
+        <article class="definition"><strong>Review boundaries</strong><span>Pages do not claim real customer orders, solver optimality, live price, inventory, freight, or third-party endorsement.</span></article>
+      </div>
+      <div class="callout">Count boundary: this is owned Packrift corpus depth. It is not a third-party backlink or SEMrush/Bing referring-domain win.</div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <p class="eyebrow">Family rollup</p>
+        <h2>Used product families</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Family</th><th>Products</th><th>Candidate cartons</th><th>Scenario items</th><th>Target cartons</th><th>Item lines</th></tr></thead>
+          <tbody><tr>
+        <td><a href="/packingsolver-source-products/families/boxes.html">Boxes</a></td>
+        <td>175</td>
+        <td>120</td>
+        <td>106</td>
+        <td>117</td>
+        <td>378</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/families/mailers.html">Mailers</a></td>
+        <td>132</td>
+        <td>0</td>
+        <td>132</td>
+        <td>0</td>
+        <td>425</td>
+      </tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <p class="eyebrow">High-usage rows</p>
+        <h2>Top source products by scenario coverage</h2>
+      </div>
+      <div class="table-wrap">
+    <table>
+      <thead><tr><th>SKU</th><th>Source product</th><th>Family</th><th>Fixture roles</th><th>Scenarios</th><th>Item lines</th><th>Target uses</th></tr></thead>
+      <tbody><tr>
+        <td><a href="/packingsolver-source-products/bcf23.html">BCF23</a></td>
+        <td>4.75x3.5x2 White Fibreboard Folding Cartons - Snap Assembly, Case of 200</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>38</td>
+        <td>38</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bc3.html">BC3</a></td>
+        <td>4 3/4&quot; x 3 1/2&quot; x 2&quot; Gray Leatherette Set-Up Cartons - Pre-Assembled, Case of 100</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item</td>
+        <td>26</td>
+        <td>26</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/dgb443w.html">DGB443W</a></td>
+        <td>4x4x3&quot; White Chipboard Gift Box Bottoms - Flat-Ship Design, Case of 50</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item</td>
+        <td>25</td>
+        <td>25</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/633.html">633</a></td>
+        <td>6x3x3 ECT-32 Kraft Corrugated Boxes - Long Item Shipping, 25 Bundle</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>17</td>
+        <td>17</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bgh122k.html">BGH122K</a></td>
+        <td>4 3/4 x 2 5/16 x 8 9/16&quot; Kraft Hardware Bags - Heavy-Duty, Case of 400</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>15</td>
+        <td>15</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/654.html">654</a></td>
+        <td>6x5x4 ECT-32 Kraft Corrugated Boxes - Standard Strength Shipping, 25-Pack</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>15</td>
+        <td>12</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/664.html">664</a></td>
+        <td>6x6x4 ECT-32 Kraft Corrugated Boxes - 25 Pack Bulk Shipping</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>13</td>
+        <td>10</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/544.html">544</a></td>
+        <td>5x4x4 ECT-32 Kraft Corrugated Boxes - Standard Strength Shipping, Bundle of 25</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item</td>
+        <td>12</td>
+        <td>12</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b854.html">B854</a></td>
+        <td>12 x 7.25&quot; Kraft Heat-Seal Bubble Mailers #1 - Lightweight Protection, Case of 100</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>11</td>
+        <td>11</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/cv57.html">CV57</a></td>
+        <td>5x7 Clear View Poly Mailers, 2.5 Mil Self-Seal, 100 Pack</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>11</td>
+        <td>11</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/dgb663w.html">DGB663W</a></td>
+        <td>6x6x3 White Chipboard Gift Box Bottoms - High-Gloss Presentation, Case of 50</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>11</td>
+        <td>11</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bcf26.html">BCF26</a></td>
+        <td>12x3.5x2&quot; White Fibreboard Folding Cartons - Snap-Lock Design, Case of 200</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>10</td>
+        <td>10</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/1054.html">1054</a></td>
+        <td>10x5x4 ECT-32 Kraft Corrugated Boxes - Long Side Opening, 25 Bundle</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>10</td>
+        <td>7</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/1333.html">1333</a></td>
+        <td>13x3x3 ECT-32 Kraft Corrugated Long Boxes - Easy Pack, 25 Bundle</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>9</td>
+        <td>9</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bgh125k.html">BGH125K</a></td>
+        <td>6x3.625x11 Kraft Hardware Bags - Heavy-Duty Paper Sacks, Case of 400</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>9</td>
+        <td>9</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/fsa1062.html">FSA1062</a></td>
+        <td>10x6x2&quot; Anti-Static Foam Shipper Box - 200# Corrugated, Case of 24</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>9</td>
+        <td>9</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/943.html">943</a></td>
+        <td>9x4x3 ECT-32 Kraft Corrugated Boxes - Long Item Shipping, 25 Bundle</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>9</td>
+        <td>6</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/999.html">999</a></td>
+        <td>9x9x9 ECT-32 Kraft Corrugated Cube Boxes - 25 Pack Bundle</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>9</td>
+        <td>6</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/fsa963.html">FSA963</a></td>
+        <td>9x6x3.25&quot; Anti-Static Foam Shipper Box - 200# Corrugated, Case of 24</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>9</td>
+        <td>6</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b884.html">B884</a></td>
+        <td>12 x 7 1/4&quot; #1 Nylon Reinforced Mailers - Tear Resistant, Case of 1000</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/dgb666w.html">DGB666W</a></td>
+        <td>6x6x6 White Chipboard Gift Box Bottoms - Flat-Ship Design, Case of 50</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/mfl1081k.html">MFL1081K</a></td>
+        <td>10x8x1.5&quot; Kraft Corrugated Literature Mailer - Crush-Resistant, 50-Pack</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/ml1043.html">ML1043</a></td>
+        <td>10x4x3 White Literature Mailers, ECT-32-B Corrugated, 50-Count Bundle</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/ml1291r.html">ML1291R</a></td>
+        <td>12 1/8 x 9 1/4 x 1 1/4 White Corrugated Literature Mailers - 50 Pack</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/884.html">884</a></td>
+        <td>8x8x4 ECT-32 Kraft Corrugated Boxes - Bundle of 25</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>8</td>
+        <td>5</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/fsa10104.html">FSA10104</a></td>
+        <td>10x10x4 Anti-Static Foam Shipper Box - 200# Corrugated, Case of 24</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>8</td>
+        <td>5</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b829.html">B829</a></td>
+        <td>10x5 Bubble Lined Poly Mailers 2 Mil White - 250 Case Pack</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>7</td>
+        <td>7</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b82925pk.html">B82925PK</a></td>
+        <td>10 x 5&quot; Bubble Lined Poly Mailers, 3/16&quot; Cushioning - 25 Pack</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>7</td>
+        <td>7</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bgh123k.html">BGH123K</a></td>
+        <td>5x3.25x9.75&quot; Kraft Hardware Bags - Heavy-Duty Paper Sacks, Case of 400</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>7</td>
+        <td>7</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bgh124k.html">BGH124K</a></td>
+        <td>5 1/4 x 3 7/16 x 10 15/16&quot; Kraft Hardware Bags - Heavy-Duty, Case of 400</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>7</td>
+        <td>7</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/cv912100pk.html">CV912100PK</a></td>
+        <td>9x12&quot; Clear View Poly Mailers, 2.5 Mil Self-Seal, 100/Case</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>7</td>
+        <td>7</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/m1162k.html">M1162K</a></td>
+        <td>11x6.5x2.75 Kraft Literature Mailer - Self-Seal, ECT-32 Corrugated, 50/Bundle</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>7</td>
+        <td>7</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/11118.html">11118</a></td>
+        <td>11x11x8&quot; ECT-32 Kraft Corrugated Boxes - Bundle of 25</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>7</td>
+        <td>4</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/864w.html">864W</a></td>
+        <td>8x6x4 White Corrugated Boxes ECT-32 Single Wall - 25 Pack Bundle</td>
+        <td>Boxes</td>
+        <td>Candidate carton, Scenario item, Target carton anchor</td>
+        <td>7</td>
+        <td>4</td>
+        <td>3</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/774.html">774</a></td>
+        <td>7x7x4&quot; ECT-32 Kraft Corrugated Shipping Boxes - 25 Pack</td>
+        <td>Boxes</td>
+        <td>Scenario item</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b804ss.html">B804SS</a></td>
+        <td>7.25x12&quot; Kraft Self-Seal Padded Mailers #1 - Puncture Resistant, Case of 100</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b873.html">B873</a></td>
+        <td>9x12 White Poly Mailers with Tear Strip - Self-Seal, 2.5 Mil, 500/Case</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/b884ss.html">B884SS</a></td>
+        <td>12x7.25 #1 Self-Seal Nylon Reinforced Mailers - 1000/Case</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/bgs101k.html">BGS101K</a></td>
+        <td>5.5x3.25x8.375&quot; Kraft Paper Shopping Bags w/ Handles - Case of 250</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><a href="/packingsolver-source-products/en1064.html">EN1064</a></td>
+        <td>11x5x2&quot; Kraft Expandable Self-Seal Envelopes - Fast Peel &amp; Seal, Case of 100</td>
+        <td>Mailers</td>
+        <td>Scenario item</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+      </tr></tbody>
+    </table>
+  </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <p class="eyebrow">Machine-readable files</p>
+        <h2>Provenance sidecars</h2>
+      </div>
+      <div class="sidecar-grid">
+        <a class="sidecar" href="/data/packingsolver-fixtures/source-product-usage.json"><strong>source-product-usage.json</strong><span>Full product, role, scenario, and family records</span></a>
+        <a class="sidecar" href="/data/packingsolver-fixtures/source-product-usage.csv"><strong>source-product-usage.csv</strong><span>Flat row per used source SKU</span></a>
+        <a class="sidecar" href="/data/packingsolver-fixtures/source-product-usage-summary.json"><strong>source-product summary</strong><span>Counts, role totals, and family rollups</span></a>
+        <a class="sidecar" href="/data/packingsolver-fixtures/source-product-usage.schema.json"><strong>usage schema</strong><span>JSON Schema for the CSV row contract</span></a>
+        <a class="sidecar" href="/sitemap-packingsolver-source-products.xml"><strong>source-product sitemap</strong><span>Dedicated sitemap for provenance pages</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>Packrift public resource navigator</span>
+    <a href="/sitemap.xml">Sitemap</a>
+    <a href="/robots.txt">Robots</a>
+  </footer>
+</body>
+</html>

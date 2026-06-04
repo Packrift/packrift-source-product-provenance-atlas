@@ -1,0 +1,47 @@
+{
+  "profile": "data-package",
+  "name": "packrift-source-product-provenance-atlas",
+  "title": "Packrift Source-Product Provenance Atlas Public Source",
+  "description": "Public source-of-record package for the Packrift Source-Product Provenance Atlas.",
+  "homepage": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html",
+  "sources": [
+    {
+      "title": "Live Source-Product Provenance Atlas",
+      "path": "https://packrift-benchmark-navigator.vercel.app/packingsolver-source-products.html"
+    }
+  ],
+  "resources": [
+    {
+      "name": "source-product-usage-json",
+      "path": "data/packingsolver-fixtures/source-product-usage.json",
+      "format": "json"
+    },
+    {
+      "name": "source-product-usage-csv",
+      "path": "data/packingsolver-fixtures/source-product-usage.csv",
+      "format": "csv"
+    },
+    {
+      "name": "source-product-usage-summary",
+      "path": "data/packingsolver-fixtures/source-product-usage-summary.json",
+      "format": "json"
+    },
+    {
+      "name": "source-product-usage-schema",
+      "path": "data/packingsolver-fixtures/source-product-usage.schema.json",
+      "format": "json"
+    },
+    {
+      "name": "sitemap",
+      "path": "sitemap.xml",
+      "format": "xml"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "public-source-boundary",
+      "title": "Public source boundary only"
+    }
+  ]
+}
+
